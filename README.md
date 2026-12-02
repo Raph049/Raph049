@@ -213,8 +213,8 @@ src="https://github-readme-activity-graph-gamma-one.vercel.app/graph?username=Ra
 
 <!-- QUOTE_START -->
 
-> "Hard work is worthless for those that don't believe in themselves."  
-> **— Naruto Uzumaki**
+> "Sometimes you have to accept that certain things are out of your control."  
+> **— Sebastian Vettel**
 
 <!-- QUOTE_END -->
 
