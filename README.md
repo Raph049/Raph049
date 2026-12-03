@@ -213,8 +213,8 @@ src="https://github-readme-activity-graph-gamma-one.vercel.app/graph?username=Ra
 
 <!-- QUOTE_START -->
 
-> "Sometimes you have to accept that certain things are out of your control."  
-> **— Sebastian Vettel**
+> "Growth occurs when one goes beyond one's limits."  
+> **— Kakashi Hatake**
 
 <!-- QUOTE_END -->
 
