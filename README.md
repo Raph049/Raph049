@@ -213,8 +213,8 @@ src="https://github-readme-activity-graph-gamma-one.vercel.app/graph?username=Ra
 
 <!-- QUOTE_START -->
 
-> "Sometimes you’ve got to lick the stamp and send it."  
-> **— Daniel Ricciardo**
+> "A ninja must see beneath the beneath."  
+> **— Kakashi Hatake**
 
 <!-- QUOTE_END -->
 
