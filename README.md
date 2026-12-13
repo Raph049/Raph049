@@ -213,8 +213,8 @@ src="https://github-readme-activity-graph-gamma-one.vercel.app/graph?username=Ra
 
 <!-- QUOTE_START -->
 
-> "The best decisions are made under pressure."  
-> **— Fernando Alonso**
+> "The harder I push, the luckier I get."  
+> **— Ayrton Senna**
 
 <!-- QUOTE_END -->
 
