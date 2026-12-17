@@ -213,8 +213,8 @@ src="https://github-readme-activity-graph-gamma-one.vercel.app/graph?username=Ra
 
 <!-- QUOTE_START -->
 
-> "A smile is the easiest way out of a difficult situation."  
-> **— Sakura Haruno**
+> "Fear. That is what we live with. And we live it every day."  
+> **— Neji Hyuga**
 
 <!-- QUOTE_END -->
 
