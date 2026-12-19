@@ -213,7 +213,7 @@ src="https://github-readme-activity-graph-gamma-one.vercel.app/graph?username=Ra
 
 <!-- QUOTE_START -->
 
-> "People's lives don't end when they die. It ends when they lose faith."  
+> "Those who cannot acknowledge themselves will eventually fail."  
 > **— Itachi Uchiha**
 
 <!-- QUOTE_END -->
