@@ -213,8 +213,8 @@ src="https://github-readme-activity-graph-gamma-one.vercel.app/graph?username=Ra
 
 <!-- QUOTE_START -->
 
-> "Wherever there is light, there are also shadows."  
-> **— Madara Uchiha**
+> "The best decisions are made under pressure."  
+> **— Fernando Alonso**
 
 <!-- QUOTE_END -->
 
