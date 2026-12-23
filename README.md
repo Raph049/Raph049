@@ -213,8 +213,8 @@ src="https://github-readme-activity-graph-gamma-one.vercel.app/graph?username=Ra
 
 <!-- QUOTE_START -->
 
-> "After everything I've faced.... Having a future with you snatched away from me ...is definitely the most terrifying thing I've ever had to endure...."  
-> **— Gajeel Redfox**
+> "People's lives don't end when they die. It ends when they lose faith."  
+> **— Itachi Uchiha**
 
 <!-- QUOTE_END -->
 
