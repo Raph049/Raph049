@@ -213,8 +213,8 @@ src="https://github-readme-activity-graph-gamma-one.vercel.app/graph?username=Ra
 
 <!-- QUOTE_START -->
 
-> "There are people in this world that enjoy being alone, but there isn't a single person who can bear solitude."  
-> **— Makarov Dreyar**
+> "It is always sad to part with those whom you love but your companions will help you bear that sadness."  
+> **— Erza Scarlet**
 
 <!-- QUOTE_END -->
 
