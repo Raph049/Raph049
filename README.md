@@ -213,8 +213,8 @@ src="https://github-readme-activity-graph-gamma-one.vercel.app/graph?username=Ra
 
 <!-- QUOTE_START -->
 
-> "Wherever there is light, there are also shadows."  
-> **— Madara Uchiha**
+> "When people are protecting something truly precious to them, they truly can become as strong as they need to be."  
+> **— Haku**
 
 <!-- QUOTE_END -->
 
