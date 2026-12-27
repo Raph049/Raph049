@@ -213,8 +213,8 @@ src="https://github-readme-activity-graph-gamma-one.vercel.app/graph?username=Ra
 
 <!-- QUOTE_START -->
 
-> "When people are protecting something truly precious to them, they truly can become as strong as they need to be."  
-> **— Haku**
+> "Simply lovely."  
+> **— Max Verstappen**
 
 <!-- QUOTE_END -->
 
