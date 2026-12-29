@@ -213,8 +213,8 @@ src="https://github-readme-activity-graph-gamma-one.vercel.app/graph?username=Ra
 
 <!-- QUOTE_START -->
 
-> "Knowing what it feels to be in pain is exactly why we try to be kind to others."  
-> **— Jiraiya**
+> "There are people in this world that enjoy being alone, but there isn't a single person who can bear solitude."  
+> **— Makarov Dreyar**
 
 <!-- QUOTE_END -->
 
