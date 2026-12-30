@@ -213,8 +213,8 @@ src="https://github-readme-activity-graph-gamma-one.vercel.app/graph?username=Ra
 
 <!-- QUOTE_START -->
 
-> "There are people in this world that enjoy being alone, but there isn't a single person who can bear solitude."  
-> **— Makarov Dreyar**
+> "Sometimes you have to accept that certain things are out of your control."  
+> **— Sebastian Vettel**
 
 <!-- QUOTE_END -->
 
