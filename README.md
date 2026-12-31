@@ -213,8 +213,8 @@ src="https://github-readme-activity-graph-gamma-one.vercel.app/graph?username=Ra
 
 <!-- QUOTE_START -->
 
-> "A smile is the easiest way out of a difficult situation."  
-> **— Sakura Haruno**
+> "You cannot overtake fifteen cars when it's sunny, but you can when it's raining."  
+> **— Ayrton Senna**
 
 <!-- QUOTE_END -->
 
