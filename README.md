@@ -213,8 +213,8 @@ src="https://github-readme-activity-graph-gamma-one.vercel.app/graph?username=Ra
 
 <!-- QUOTE_START -->
 
-> "You cannot overtake fifteen cars when it's sunny, but you can when it's raining."  
-> **— Ayrton Senna**
+> "A ninja must see beneath the beneath."  
+> **— Kakashi Hatake**
 
 <!-- QUOTE_END -->
 
