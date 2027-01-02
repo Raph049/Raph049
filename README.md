@@ -213,8 +213,8 @@ src="https://github-readme-activity-graph-gamma-one.vercel.app/graph?username=Ra
 
 <!-- QUOTE_START -->
 
-> "Simply lovely."  
-> **— Max Verstappen**
+> "Sometimes you have to accept that certain things are out of your control."  
+> **— Sebastian Vettel**
 
 <!-- QUOTE_END -->
 
